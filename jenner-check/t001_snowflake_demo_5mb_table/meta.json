@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_snowflake_demo_5mb_table",
+  "source_file": "SD314-Superdemo - snowflake demo.sas",
+  "source_blob_sha": "c1cfb0e83f6d21064415559331e5e44597239ccf",
+  "source_commit": "4536471bc0d8b072fc11342ca8af62bbb1c516d1",
+  "notes": "The work.small_table_5MB DATA step (lines 11-22), byte-identical; the ODBC LIBNAME and Snowflake write/read steps need a live database and are not included."
+}
